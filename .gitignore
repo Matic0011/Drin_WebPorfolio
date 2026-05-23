@@ -1,0 +1,15 @@
+# Dev tools (not needed for the live site)
+temporary screenshots/
+screenshot.mjs
+screenshot-check.mjs
+screenshot-check2.mjs
+serve.mjs
+CLAUDE.md
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
